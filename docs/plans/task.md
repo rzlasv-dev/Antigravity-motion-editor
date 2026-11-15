@@ -1,8 +1,8 @@
 | Task | Name | Status | Verification |
 | :--- | :--- | :--- | :--- |
 | 1 | Design System & Antigravity Customizations | done | JSON check |
-| 2 | Script Parser & Validator (`parse_script.py`) | in_progress | `python -m unittest` |
-| 3 | Edge-TTS Audio/Timeline & Micro-SFX Generators | not_started | `python -m unittest` |
+| 2 | Script Parser & Validator (`parse_script.py`) | done | `python -m unittest` |
+| 3 | Edge-TTS Audio/Timeline & Micro-SFX Generators | in_progress | `python -m unittest` |
 | 4 | Remotion Scaffold, Tokens & Timeline Helpers | not_started | `node --test` + `tsc` |
 | 5 | Core Motion Engine Components | not_started | `npx tsc --noEmit` |
 | 6 | 2D Hand-Drawn Sketch System & Objects | not_started | `npx tsc --noEmit` |
