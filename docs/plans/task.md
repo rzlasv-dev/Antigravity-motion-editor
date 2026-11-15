@@ -6,4 +6,4 @@
 | 4 | Remotion Scaffold, Tokens & Timeline Helpers | done | `node --test` + `tsc` |
 | 5 | Core Motion Engine Components | done | `npx tsc --noEmit` |
 | 6 | 2D Hand-Drawn Sketch System & Objects | done | `npx tsc --noEmit` |
-| 7 | Root Composition, Demo Project & E2E Render | in_progress | Full E2E test + render |
+| 7 | Root Composition, Demo Project & E2E Render | done | Full E2E test + render |

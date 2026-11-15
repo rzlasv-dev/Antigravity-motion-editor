@@ -6,15 +6,17 @@ import { getCaptionWindowWords, type WordTiming } from "./timeline";
 type KineticSubtitleProps = {
   words: WordTiming[];
   accentColor?: string;
+  offsetMs?: number;
 };
 
 export const KineticSubtitle: React.FC<KineticSubtitleProps> = ({
   words,
   accentColor = tokens.colors.accentHighlight,
+  offsetMs = 0,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const currentMs = (frame / fps) * 1000;
+  const currentMs = offsetMs + (frame / fps) * 1000;
 
   const visibleWords = getCaptionWindowWords(words, currentMs, 3);
   if (visibleWords.length === 0) {
@@ -26,7 +28,7 @@ export const KineticSubtitle: React.FC<KineticSubtitleProps> = ({
       style={{
         position: "absolute",
         left: tokens.canvas.safeZone.left,
-        right: tokens.canvas.safeZone.right,
+        right: tokens.canvas.safeZone.left,
         bottom: tokens.canvas.safeZone.bottom,
         display: "flex",
         flexWrap: "wrap",
@@ -43,7 +45,7 @@ export const KineticSubtitle: React.FC<KineticSubtitleProps> = ({
       {visibleWords.map((word, idx) => {
         const isActive = currentMs >= word.startMs && currentMs <= word.endMs + 140;
         const hasSpoken = currentMs >= word.startMs;
-        const wordStartFrame = Math.round((word.startMs / 1000) * fps);
+        const wordStartFrame = Math.round(((word.startMs - offsetMs) / 1000) * fps);
         const popSpring = spring({
           frame: Math.max(0, frame - wordStartFrame),
           fps,

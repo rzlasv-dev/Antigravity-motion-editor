@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "title": "Bikin Reels Cepat Tanpa Rasa PPT",
+    "voice": "id-ID-ArdiNeural",
+    "rate": "-4%",
+    "pitch": "-2Hz",
+    "accentColor": "#A3E635"
+  },
+  "audioFile": "projects/demo-01/voiceover.mp3",
+  "durationMs": 19850,
+  "beats": [
+    {
+      "index": 1,
+      "object": "sketch-truck",
+      "transition": "whip-pan",
+      "camera": "zoom-in",
+      "label": "HOOK",
+      "text": "Banyak yang mikir bikin video cepat itu harus korbankan kualitas.",
+      "startMs": 0,
+      "endMs": 4348,
+      "words": [
+        {
+          "text": "Banyak",
+          "startMs": 101,
+          "endMs": 478,
+          "emphasis": false
+        },
+        {
+          "text": "yang",
+          "startMs": 478,
+          "endMs": 595,
+          "emphasis": false
+        },
+        {
+          "text": "mikir",
+          "startMs": 595,
+          "endMs": 894,
+          "emphasis": false
+        },
+        {
+          "text": "bikin",
+          "startMs": 895,
+          "endMs": 1155,
+          "emphasis": false
+        },
+        {
+          "text": "video",
+          "startMs": 1155,
+          "endMs": 1441,
+          "emphasis": false
+        },
+        {
+          "text": "cepat",
+          "startMs": 1442,
+          "endMs": 1689,
+          "emphasis": true
+        },
+        {
+          "text": "itu",
+          "startMs": 1689,
+          "endMs": 2001,
+          "emphasis": false
+        },
+        {
+          "text": "harus",
+          "startMs": 2002,
+          "endMs": 2249,
+          "emphasis": false
+        },
+        {
+          "text": "korbankan",
+          "startMs": 2249,
+          "endMs": 2730,
+          "emphasis": false
+        },
+        {
+          "text": "kualitas",
+          "startMs": 2731,
+          "endMs": 3460,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "object": "sketch-brain",
+      "transition": "slide-morph",
+      "camera": "pan-right",
+      "label": "MASALAH",
+      "text": "Padahal yang bikin macet itu bukan editnya, tapi naskah yang kepanjangan.",
+      "startMs": 4348,
+      "endMs": 9192,
+      "words": [
+        {
+          "text": "Padahal",
+          "startMs": 4348,
+          "endMs": 4712,
+          "emphasis": false
+        },
+        {
+          "text": "yang",
+          "startMs": 4713,
+          "endMs": 4843,
+          "emphasis": false
+        },
+        {
+          "text": "bikin",
+          "startMs": 4843,
+          "endMs": 5051,
+          "emphasis": false
+        },
+        {
+          "text": "macet",
+          "startMs": 5052,
+          "endMs": 5325,
+          "emphasis": false
+        },
+        {
+          "text": "itu",
+          "startMs": 5325,
+          "endMs": 5559,
+          "emphasis": false
+        },
+        {
+          "text": "bukan",
+          "startMs": 5559,
+          "endMs": 5806,
+          "emphasis": false
+        },
+        {
+          "text": "editnya",
+          "startMs": 5807,
+          "endMs": 6484,
+          "emphasis": false
+        },
+        {
+          "text": "tapi",
+          "startMs": 6770,
+          "endMs": 7030,
+          "emphasis": false
+        },
+        {
+          "text": "naskah",
+          "startMs": 7031,
+          "endMs": 7395,
+          "emphasis": true
+        },
+        {
+          "text": "yang",
+          "startMs": 7395,
+          "endMs": 7512,
+          "emphasis": false
+        },
+        {
+          "text": "kepanjangan",
+          "startMs": 7513,
+          "endMs": 8307,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "object": "sketch-gear",
+      "transition": "sketch-wipe",
+      "camera": "zoom-out",
+      "label": "SISTEM",
+      "text": "Begitu kamu pecah jadi potongan singkat dan visual sketsa hidup, ritmenya langsung mengalir.",
+      "startMs": 9192,
+      "endMs": 14908,
+      "words": [
+        {
+          "text": "Begitu",
+          "startMs": 9192,
+          "endMs": 9556,
+          "emphasis": false
+        },
+        {
+          "text": "kamu",
+          "startMs": 9557,
+          "endMs": 9739,
+          "emphasis": false
+        },
+        {
+          "text": "pecah",
+          "startMs": 9739,
+          "endMs": 10051,
+          "emphasis": false
+        },
+        {
+          "text": "jadi",
+          "startMs": 10052,
+          "endMs": 10260,
+          "emphasis": false
+        },
+        {
+          "text": "potongan",
+          "startMs": 10260,
+          "endMs": 10598,
+          "emphasis": false
+        },
+        {
+          "text": "singkat",
+          "startMs": 10598,
+          "endMs": 11001,
+          "emphasis": false
+        },
+        {
+          "text": "dan",
+          "startMs": 11002,
+          "endMs": 11158,
+          "emphasis": false
+        },
+        {
+          "text": "visual",
+          "startMs": 11158,
+          "endMs": 11522,
+          "emphasis": false
+        },
+        {
+          "text": "sketsa",
+          "startMs": 11523,
+          "endMs": 11861,
+          "emphasis": true
+        },
+        {
+          "text": "hidup",
+          "startMs": 11862,
+          "endMs": 12343,
+          "emphasis": false
+        },
+        {
+          "text": "ritmenya",
+          "startMs": 12630,
+          "endMs": 13085,
+          "emphasis": false
+        },
+        {
+          "text": "langsung",
+          "startMs": 13085,
+          "endMs": 13423,
+          "emphasis": false
+        },
+        {
+          "text": "mengalir",
+          "startMs": 13424,
+          "endMs": 14022,
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "object": "sketch-rocket",
+      "transition": "zoom-cut",
+      "camera": "drift",
+      "label": "HASIL",
+      "text": "Hasilnya bukan slide kaku, tapi video dinamis yang enak ditonton sampai habis.",
+      "startMs": 14908,
+      "endMs": 19850,
+      "words": [
+        {
+          "text": "Hasilnya",
+          "startMs": 14908,
+          "endMs": 15389,
+          "emphasis": false
+        },
+        {
+          "text": "bukan",
+          "startMs": 15390,
+          "endMs": 15637,
+          "emphasis": false
+        },
+        {
+          "text": "slide",
+          "startMs": 15638,
+          "endMs": 15911,
+          "emphasis": false
+        },
+        {
+          "text": "kaku",
+          "startMs": 15911,
+          "endMs": 16444,
+          "emphasis": false
+        },
+        {
+          "text": "tapi",
+          "startMs": 16757,
+          "endMs": 17017,
+          "emphasis": false
+        },
+        {
+          "text": "video",
+          "startMs": 17018,
+          "endMs": 17330,
+          "emphasis": false
+        },
+        {
+          "text": "dinamis",
+          "startMs": 17330,
+          "endMs": 17759,
+          "emphasis": true
+        },
+        {
+          "text": "yang",
+          "startMs": 17760,
+          "endMs": 17864,
+          "emphasis": false
+        },
+        {
+          "text": "enak",
+          "startMs": 17864,
+          "endMs": 18085,
+          "emphasis": false
+        },
+        {
+          "text": "ditonton",
+          "startMs": 18085,
+          "endMs": 18540,
+          "emphasis": false
+        },
+        {
+          "text": "sampai",
+          "startMs": 18541,
+          "endMs": 18814,
+          "emphasis": false
+        },
+        {
+          "text": "habis",
+          "startMs": 18815,
+          "endMs": 19400,
+          "emphasis": false
+        }
+      ]
+    }
+  ]
+}
