@@ -1,0 +1,28 @@
+{
+  "name": "antigravity-motion-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity AI Script Editor + Remotion 9:16 Dark Sketch Motion Graphics Editor",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ReelFromTimeline out/demo-01.mp4 --props=projects/demo-01/timeline.json",
+    "typecheck": "tsc --noEmit",
+    "test:py": "python -m unittest discover -s tests -v",
+    "test:ts": "node --experimental-strip-types --test tests/timeline.test.ts",
+    "test": "npm run test:py && npm run test:ts && npm run typecheck"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "roughjs": "^4.6.6",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

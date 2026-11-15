@@ -3,7 +3,7 @@
 | 1 | Design System & Antigravity Customizations | done | JSON check |
 | 2 | Script Parser & Validator (`parse_script.py`) | done | `python -m unittest` |
 | 3 | Edge-TTS Audio/Timeline & Micro-SFX Generators | done | `python -m unittest` |
-| 4 | Remotion Scaffold, Tokens & Timeline Helpers | in_progress | `node --test` + `tsc` |
-| 5 | Core Motion Engine Components | not_started | `npx tsc --noEmit` |
+| 4 | Remotion Scaffold, Tokens & Timeline Helpers | done | `node --test` + `tsc` |
+| 5 | Core Motion Engine Components | in_progress | `npx tsc --noEmit` |
 | 6 | 2D Hand-Drawn Sketch System & Objects | not_started | `npx tsc --noEmit` |
 | 7 | Root Composition, Demo Project & E2E Render | not_started | Full E2E test + render |
