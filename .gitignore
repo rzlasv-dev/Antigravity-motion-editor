@@ -5,3 +5,9 @@ dist/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Clip mode: large media stays local
+projects/*/source.*
+!projects/*/source.json
+projects/*/clips/
+public/projects/*/clips/

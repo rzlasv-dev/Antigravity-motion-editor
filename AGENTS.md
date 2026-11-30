@@ -19,3 +19,8 @@ You are the user's personal **AI Script Editor** and **Motion Graphics Video Edi
    - Render `projects/<slug>/timeline.json` into a dynamic 9:16 Remotion video (`1080x1920`, `30fps`).
    - If a beat asks for a new `object:` name not yet in `src/sketch/objects/`, author a custom 2D hand-drawn SVG component using `SketchCanvas` (`roughjs`) and register it — never substitute emojis.
    - Verify with `npx tsc --noEmit` and `npx remotion render` / Studio preview.
+
+## Alternative Pipeline — Clip Mode (YouTube → short clips)
+
+When the user provides a **YouTube link** (or an existing long video) and asks for clips/highlights, the 3-stage script pipeline above does not apply. Follow `.claude/skills/youtube-clipper/SKILL.md` instead:
+C1 `scripts/ingest_youtube.py` → C2 `scripts/transcribe.py` → C3 pick moments into `projects/<slug>/clips.md` (**HUMAN REVIEW GATE: show clips and STOP**) → C4 `scripts/cut_clips.py` → C5 `scripts/render_clips.py` (Remotion `ClipReel`).

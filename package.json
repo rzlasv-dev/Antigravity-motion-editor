@@ -9,7 +9,7 @@
     "render": "remotion render src/index.ts ReelFromTimeline out/demo-01.mp4 --props=projects/demo-01/timeline.json",
     "typecheck": "tsc --noEmit",
     "test:py": "python -m unittest discover -s tests -v",
-    "test:ts": "node --experimental-strip-types --test tests/timeline.test.ts",
+    "test:ts": "node --experimental-strip-types --test tests/timeline.test.ts tests/clipTimeline.test.ts",
     "test": "npm run test:py && npm run test:ts && npm run typecheck"
   },
   "dependencies": {

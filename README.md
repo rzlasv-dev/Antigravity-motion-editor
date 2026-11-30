@@ -23,10 +23,45 @@ Repositori ini mengubah **Antigravity** menjadi **AI Editor Naskah + AI Video Mo
      npx remotion render src/index.ts ReelFromTimeline out/<slug>.mp4 --props=projects/<slug>/timeline.json
      ```
 
+## Mode Clip — Link YouTube → Klip Pendek (dari Claude Code)
+
+Alur tambahan yang terinspirasi dari [AutoClip](https://github.com/zhouxiaoka/autoclip) (MIT): video panjang (podcast, wawancara, talk) dipotong menjadi beberapa klip 9:16 dengan kinetic subtitle bergaya desain repo ini. **Claude Code sendiri yang memilih momen terbaik**, jadi tidak perlu API key LLM; transkripsi berjalan lokal dengan faster-whisper.
+
+**Setup sekali:** `npm install`, `pip install -r requirements.txt`, dan FFmpeg harus ada di PATH.
+
+**Cara pakai:** buka repo ini di Claude Code, lalu tulis misalnya:
+> Buat klip dari https://youtu.be/xxxx
+
+Claude Code akan mengikuti skill `youtube-clipper`:
+
+| Tahap | Perintah | Hasil |
+|---|---|---|
+| C1 Download | `python scripts/ingest_youtube.py <url> --slug <slug>` | `projects/<slug>/source.mp4` |
+| C2 Transkripsi | `python scripts/transcribe.py projects/<slug>` | `transcript.json` (timing per kata) + `transcript.md` |
+| C3 Pilih momen | Claude menulis `projects/<slug>/clips.md` | **Berhenti untuk review kamu** |
+| C4 Potong + 9:16 | `python scripts/cut_clips.py projects/<slug>` | `public/projects/<slug>/clips/clip-NN.mp4` + props JSON |
+| C5 Render | `python scripts/render_clips.py projects/<slug>` | `out/<slug>/clip-NN.mp4` |
+
+Format `clips.md` (bisa kamu edit sendiri sebelum tahap C4):
+```markdown
+## Clip 1 | start: 00:12:03 | end: 00:12:51 | fit: crop | crop_x: 0.5
+title: Judul untuk caption upload
+hook: Teks layar 3 detik pertama
+keywords: kata, kunci
+```
+- `fit: crop` mengisi layar 9:16 (cocok untuk satu pembicara); `fit: blur` menampilkan frame 16:9 utuh di atas latar blur (cocok untuk dua orang, slide, gameplay).
+- `crop_x` menggeser area crop (0 = kiri, 0.5 = tengah, 1 = kanan).
+- Waktu boleh perkiraan; pemotong otomatis menempel ke batas kata.
+
+Komposisi Remotion `ClipReel` menambahkan: hook card 3 detik dengan garis sketsa, kinetic subtitle per kata, sorotan + *punch-in zoom* pada kata kunci, dan micro-SFX. File video besar (`source.*`, klip, render) tidak ikut di-commit.
+
+Tips: transkripsi di CPU lambat (model `small` kira-kira 0,3–1x durasi video). Pakai `--model medium` untuk akurasi lebih baik, atau `--device cuda` kalau ada GPU NVIDIA. Kalau YouTube minta login, tambahkan `--cookies-from-browser chrome`. Gunakan hanya video milikmu atau yang boleh dipakai ulang.
+
 ## Struktur Utama
 - `AGENTS.md` & `.agents/` — aturan dan *skills* (`script-editor`, `motion-editor`) untuk Antigravity.
 - `design-system/` — `DESIGN.md` dan `tokens.json` (warna, font, zona aman 9:16, kurva *spring*, preset suara).
-- `scripts/` — `parse_script.py`, `generate_audio.py`, `generate_sfx.py`.
+- `scripts/` — `parse_script.py`, `generate_audio.py`, `generate_sfx.py`; mode clip: `ingest_youtube.py`, `transcribe.py`, `cut_clips.py`, `render_clips.py`, `clip_tools.py`.
+- `CLAUDE.md` & `.claude/skills/youtube-clipper/` — panduan dan skill untuk Claude Code.
 - `src/engine/` — `DarkBackdrop`, `CameraRig`, `SceneTransition`, `KineticSubtitle`, `timeline.ts`.
 - `src/sketch/` — `SketchCanvas` (`roughjs`) + objek 2D (`sketch-truck`, `sketch-brain`, `sketch-rocket`, `sketch-chart`, `sketch-gear`, `sketch-bulb`).
 - `projects/demo-01/` — contoh proyek lengkap dari `raw-idea.md` sampai `timeline.json`.
